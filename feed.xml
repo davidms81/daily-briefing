@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>The Daily Briefing</title>
+  <link>https://davidms81.github.io/daily-briefing/</link>
+  <language>en-us</language>
+  <description>A private, AI-generated morning briefing on top stories, world news, business and tech, summarised from public reporting.</description>
+  <itunes:author>Daily Briefing</itunes:author>
+  <itunes:image href="https://davidms81.github.io/daily-briefing/cover.jpg"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>Wednesday, December 9: Iran sanctions, Israel&#x27;s confidence vote, Tesla–SpaceX deal off</title>
+    <description>Iran sanctions and the Hormuz friendly-fire incident; Eisenkot&#x27;s bid to unseat Netanyahu; Zelenskyy on US aid; far right takes a German state; UK under-16 social media ban; Kenya health deal struck down; Trump&#x27;s arch funding; Ocasio-Cortez runs for Senate; November jobs; Tesla and SpaceX end merger talks; 23-hour trading; Nvidia chip smuggling indictment; ChatGPT and the Tumbler Ridge filings. Sources: NPR, PBS NewsHour.</description>
+    <pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
+    <guid isPermaLink="false">daily-briefing-2026-12-09</guid>
+    <enclosure url="https://davidms81.github.io/daily-briefing/episodes/2026-12-09.mp3" length="17873702" type="audio/mpeg"/>
+    <itunes:duration>0:24:49</itunes:duration>
+  </item>
+</channel>
+</rss>
